@@ -1,0 +1,6 @@
+﻿  Main.cpp
+C:\Users\User\source\repos\Hesh tab\Hesh tab\Main.cpp(107,19): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+  STUDENT.cpp
+C:\Users\User\source\repos\Hesh tab\Hesh tab\STUDENT.cpp(41,13): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+  Создание кода...
+  Hesh tab.vcxproj -> C:\Users\User\source\repos\Hesh tab\x64\Debug\Hesh tab.exe
